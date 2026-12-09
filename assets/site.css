@@ -1,8 +1,8 @@
 /* Motion wall — page-specific styles. Shell (header-less) styles live in shell.css, copied from the Social Academy guide-page design. */
 :root{
-  --shd:0 12px 22px -8px rgba(43,27,61,.62),0 3px 7px rgba(43,27,61,.32);
-  --shd-card:0 0 0 1.5px rgba(43,27,61,.38),0 0 26px 3px rgba(43,27,61,.36),0 24px 44px -10px rgba(43,27,61,.55);
-  --bd:2px solid #2b1b3d;
+  --shd:0 6px 12px -6px rgba(43,27,61,.34),0 2px 4px rgba(43,27,61,.14);
+  --shd-card:0 0 0 1px rgba(43,27,61,.16),0 0 14px 1px rgba(43,27,61,.18),0 14px 26px -10px rgba(43,27,61,.3);
+  --bd:1px solid var(--bc,#e4c1f9);
 }
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
@@ -97,3 +97,21 @@ dialog::backdrop{background:rgba(31,18,48,.62);backdrop-filter:blur(4px)}
 .chip{padding:5px 12px;font-size:14px}
 .cats{gap:7px}
 .search input{width:210px}
+
+/* round 3: 1px light palette borders per category, softer shadows */
+.pills li:nth-child(1){--bc:#ff99c8}.pills li:nth-child(2){--bc:#a9def9}.pills li:nth-child(3){--bc:#f0da63}.pills li:nth-child(4){--bc:#86d6a6}
+.chip[data-cat=""]{--bc:#e4c1f9}
+.chip[data-cat="文字動效"]{--bc:#ff99c8}
+.chip[data-cat="位移與節奏"]{--bc:#a9def9}
+.chip[data-cat="轉場與版面"]{--bc:#f0da63}
+.chip[data-cat="材質與光學"]{--bc:#e4c1f9}
+.chip[data-cat="粒子與自然"]{--bc:#86d6a6}
+.chip[data-cat="互動與元件"]{--bc:#ff99c8}
+.chip[aria-pressed=true]{border-color:var(--bc)}
+.btn.pri{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 20px -10px rgba(43,27,61,.5),0 3px 6px -2px rgba(43,27,61,.25)}
+.btn.ghost{box-shadow:inset 0 1px 0 #fff,0 8px 14px -8px rgba(43,27,61,.4),0 2px 4px rgba(43,27,61,.15)}
+.card:hover{box-shadow:0 0 0 1px rgba(91,45,122,.3),0 0 18px 2px rgba(43,27,61,.22),0 20px 34px -10px rgba(43,27,61,.35)}
+.faq details{box-shadow:0 8px 14px -8px rgba(43,27,61,.35),0 2px 4px rgba(43,27,61,.14)}
+.toolbar.glass{box-shadow:inset 0 1px 0 #fff,0 10px 20px -10px rgba(43,27,61,.35),0 2px 5px rgba(43,27,61,.14)}
+.search input{border-color:rgba(43,27,61,.3)}
+.etag{box-shadow:0 0 0 1px rgba(43,27,61,.25),0 2px 6px rgba(0,0,0,.25)}
