@@ -18,6 +18,9 @@ const CATS = [
 
 // effects that can actually render here
 const ALL = (window.EFFECTS || []).filter(x => x.k || (x.w && IX && IX.has(x.w)));
+// display IDs: category letter + running number inside the category, e.g. T#001
+const LETTER = { '文字動效': 'T', '位移與節奏': 'M', '轉場與版面': 'L', '材質與光學': 'F', '粒子與自然': 'P', '互動與元件': 'U' };
+for (const [name] of CATS) ALL.filter(x => x.c === name).forEach((x, i) => { x.label = (LETTER[name] || 'X') + '#' + String(i + 1).padStart(3, '0'); });
 const byId = new Map(ALL.map(x => [x.id, x]));
 $('totalCount').textContent = ALL.length;
 
@@ -28,7 +31,7 @@ try { const r = JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); if (Array.isA
 const saveFavs = () => { try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch (e) {} $('favCount').textContent = favs.size; };
 
 /* ---------- prompt + clipboard ---------- */
-const promptOf = x => '請幫我加上「' + x.n + '」動態效果。\n它的樣子：' + x.d +
+const promptOf = x => '請幫我加上「' + x.n + '」（' + x.label + '）動態效果。\n它的樣子：' + x.d +
   (x.w ? '\n請做成可以互動的版本，手機和電腦都能用。' : '') +
   '\n用在：（請寫上是網頁或影片的哪個地方）\n長度大約 1.8 到 3 秒，節奏乾淨，不要搶走主角。';
 let toastTimer;
@@ -93,17 +96,17 @@ function syncCard(it) {
 }
 function buildCard(x, i) {
   const card = make('article', 'card'); card.dataset.id = x.id;
-  card.dataset.text = (x.n + ' ' + x.d + ' ' + x.id).toLowerCase();
+  card.dataset.text = (x.n + ' ' + x.d + ' ' + x.id + ' ' + x.label + ' ' + x.label.replace('#', '')).toLowerCase();
   const box = make('div', 'pvbox');
   const pv = make('div', 'pv'); pv.tabIndex = 0; pv.setAttribute('role', 'button'); pv.setAttribute('aria-label', '放大預覽 ' + x.n); pv.dataset.id = x.id;
   const it = { x, pv, off: (i * 521) % DUR };
   if (x.w) { it.mini = make('span', 'wall-mini'); it.mini.setAttribute('aria-hidden', 'true'); for (const ev of ['click', 'keydown', 'keyup', 'pointerdown', 'pointerup', 'input', 'change', 'drop']) it.mini.addEventListener(ev, e => e.stopPropagation()); pv.append(it.mini); }
   else { it.canvas = make('canvas'); it.canvas.width = it.canvas.height = 1; it.canvas.setAttribute('aria-hidden', 'true'); pv.append(it.canvas); }
-  const tag = make('span', 'tag', x.w ? '可以互動' : '循環預覽');
+  const tag = make('span', 'etag', x.w ? '可以互動' : '循環預覽');
   it.star = make('button', 'star', '☆'); it.star.type = 'button'; it.star.setAttribute('aria-label', '加入清單 ' + x.n); it.star.onclick = () => setFav(x.id, !favs.has(x.id));
   box.append(pv, tag, it.star);
   const cb = make('div', 'cb');
-  const h = make('h4'); h.append(make('strong', '', x.n), make('span', '', '#' + x.id));
+  const h = make('h4'); h.append(make('strong', '', x.n), make('span', '', x.label));
   const acts = make('div', 'acts');
   const bc = make('button', '', '複製提示詞'); bc.type = 'button'; bc.onclick = () => copy(promptOf(x), '已複製「' + x.n + '」的提示詞');
   it.add = make('button', '', '加入清單'); it.add.type = 'button'; it.add.onclick = () => setFav(x.id, !favs.has(x.id));
@@ -158,7 +161,7 @@ function syncViewer() { if (!current) return; const on = favs.has(current.id); $
 function openViewer(id) {
   const x = byId.get(id); if (!x) return;
   stopViewer(); current = x; modalOpen = true;
-  $('vTitle').textContent = x.n; $('vDesc').textContent = x.d;
+  $('vTitle').textContent = x.n + '　' + x.label; $('vDesc').textContent = x.d;
   $('vHint').textContent = x.w ? '這是互動型的效果，你可以直接在上面用滑鼠、手指或滾輪玩玩看。' : '';
   const stage = $('vStage');
   if (x.w) { const host = make('div', 'istage'); stage.append(host); vCleanup = IX.mount(x.w, host); }
@@ -184,7 +187,7 @@ viewer.addEventListener('keydown', e => { if (e.target.closest('.istage')) retur
 const favDialog = $('favDialog');
 function renderFavs() {
   const ids = [...favs]; const ol = $('favList'); ol.replaceChildren();
-  ids.forEach(id => { const x = byId.get(id); const li = make('li', '', x.n); const rm = make('button', '', '移除'); rm.type = 'button'; rm.onclick = () => setFav(id, false); li.append(rm); ol.append(li); });
+  ids.forEach(id => { const x = byId.get(id); const li = make('li', '', x.label + '　' + x.n); const rm = make('button', '', '移除'); rm.type = 'button'; rm.onclick = () => setFav(id, false); li.append(rm); ol.append(li); });
   $('favEmpty').hidden = ids.length > 0; $('favCopy').disabled = $('favClear').disabled = !ids.length;
 }
 $('favBtn').onclick = () => { renderFavs(); favDialog.showModal(); };
@@ -193,7 +196,7 @@ favDialog.addEventListener('click', e => { if (e.target === favDialog) favDialog
 $('favClear').onclick = () => { [...favs].forEach(id => favs.delete(id)); saveFavs(); items.forEach(syncCard); renderFavs(); };
 $('favCopy').onclick = () => {
   const xs = [...favs].map(id => byId.get(id));
-  const body = xs.map((x, i) => (i + 1) + '.「' + x.n + '」：' + x.d + (x.w ? '（請做成可以互動的版本）' : '')).join('\n');
+  const body = xs.map((x, i) => (i + 1) + '.「' + x.n + '」（' + x.label + '）：' + x.d + (x.w ? '（請做成可以互動的版本）' : '')).join('\n');
   copy('請幫我在這個頁面加上下面的動態效果：\n\n' + body + '\n\n用在：（請寫上是網頁或影片的哪個地方）\n長度大約 1.8 到 3 秒，節奏乾淨，不要搶走主角。', '已複製 ' + xs.length + ' 個效果');
 };
 

@@ -10,65 +10,64 @@
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/shell.css">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/widgets.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-<header class="top">
-  <div class="wrap bar">
-    <a class="logo" href="https://www.socialacademy.cc/home"><img src="assets/logo.png" alt="" width="40" height="40"><span>Social Academy.cc</span></a>
-    <nav class="links" aria-label="主選單">
-      <a href="https://www.socialacademy.cc/home">首頁</a>
-      <a href="https://www.socialacademy.cc/free-resources">免費資源</a>
-      <a class="btn pri sm" href="https://www.socialacademy.cc/home#subscribe">訂閱電子報</a>
-    </nav>
-  </div>
-</header>
-
 <main>
-<section class="sec hero">
-  <div class="wrap">
-    <p class="crumb"><a href="https://www.socialacademy.cc/free-resources">免費資源</a> / 動態效果展示牆</p>
-    <p class="label"><i></i>資源 · 動態效果</p>
-    <h1>350 個動態效果，<br>不用再說<mark>「要有那種感覺」</mark>。</h1>
-    <p class="lede">每一個效果都會動。你看到喜歡的，就把那一段描述複製下來，貼給 Claude，它就知道你要的是哪一種。</p>
-    <div class="ctas">
-      <a class="btn pri" href="#wall">開始逛 <span aria-hidden="true">→</span></a>
-      <a class="btn alt" href="#how">先看怎麼用</a>
+
+<!-- HERO -->
+<section class="sec hero cut" id="top" style="z-index:11">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="crumb rv"><a href="https://www.socialacademy.cc/free-resources">免費資源</a> / 動態效果展示牆</p>
+      <span class="tag rv">資源・動態效果</span>
+      <h1 class="rv">350 個動態效果，<br>不用再說<em>「要有那種感覺」</em>。</h1>
+      <p class="lead rv">每一個效果都會動。你看到喜歡的，就把那一段描述複製下來，貼給 Claude，它就知道你要的是哪一種。</p>
+      <div class="ctas rv">
+        <a class="btn pri" href="#wall">開始逛 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#how">先看怎麼用</a>
+      </div>
+      <ul class="pills rv"><li>免費取用</li><li>350 個效果</li><li>可複製的提示詞</li><li>繁體中文說明</li></ul>
+      <p class="hero-note rv">免費取用，不用留 Email。</p>
     </div>
-    <ul class="pills">
-      <li>免費取用</li><li>350 個效果</li><li>可複製的提示詞</li><li>繁體中文說明</li>
-    </ul>
-    <p class="note">免費取用，不用留 Email。</p>
   </div>
-  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 40 C240 90 480 0 720 36 C960 72 1200 14 1440 44 L1440 90 L0 90Z" fill="#e4c1f9" opacity=".55"/>
-    <path d="M0 56 C260 18 520 86 780 52 C1040 18 1240 70 1440 50 L1440 90 L0 90Z" fill="#d0f4de" opacity=".7"/>
-    <path d="M0 70 C300 40 600 90 900 66 C1140 46 1300 76 1440 64 L1440 90 L0 90Z" fill="#fffbf8"/>
-  </svg>
+  <div class="edge" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><defs><linearGradient id="eb1" x1="0" x2="1"><stop offset="0" stop-color="#ff99c8"/><stop offset=".35" stop-color="#e4c1f9"/><stop offset=".7" stop-color="#a9def9"/><stop offset="1" stop-color="#d0f4de"/></linearGradient><linearGradient id="em1" x1="0" x2="1"><stop offset="0" stop-color="#a9def9"/><stop offset=".4" stop-color="#d0f4de"/><stop offset=".75" stop-color="#fcf6bd"/><stop offset="1" stop-color="#ff99c8"/></linearGradient><linearGradient id="el1" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient></defs><g><path d="M0 70C220 150 470 10 760 70S1190 150 1440 55V160H0Z" fill="url(#eb1)" opacity=".62"/><path d="M0 102C260 32 540 162 840 96S1250 52 1440 106V160H0Z" fill="url(#em1)" opacity=".8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134V160H0Z" fill="#FFFBF8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134" fill="none" stroke="url(#el1)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></g></svg></div>
 </section>
 
-<section class="sec story">
-  <div class="wrap narrow">
-    <h2>看到喜歡的動態，卻說不出它叫什麼</h2>
-    <p>你滑到別人的影片，標題的字一個一個彈出來，你心裡想：欸，這個我也想要。可是想要之後呢？你不知道它叫什麼，搜尋的時候不知道要打什麼字，最後只好跟 Claude 說「幫我做那種很有感覺的動態」，結果做出來的東西，跟你想的不一樣。</p>
-    <p>為什麼會這樣？因為「很有感覺」這四個字，Claude 看不到形狀，它不知道你要的是慢慢浮現，還是用力砸下來。所以我把 350 個動態效果放在同一個頁面，每一個都會動，你一眼就看得到它長什麼樣子，再把那一段描述複製給 Claude，它就知道你要什麼。</p>
-    <p>你不需要先懂動畫，也不用記住任何專有名詞，只需要先找到一個你會說「就是這個」的效果。</p>
+<!-- STORY -->
+<section class="sec guides cutf ov" id="story" style="z-index:10">
+  <div class="bgm"></div>
+  <div class="wrap med">
+    <div class="head rv">
+      <span class="tag">為什麼做這個</span>
+      <h2 class="h2">看到喜歡的動態，卻說不出它叫什麼</h2>
+    </div>
+    <p class="story-p rv">你滑到別人的影片，標題的字一個一個彈出來，你心裡想：欸，這個我也想要。可是想要之後呢？你不知道它叫什麼，搜尋的時候不知道要打什麼字，最後只好跟 Claude 說「幫我做那種很有感覺的動態」，結果做出來的東西，跟你想的不一樣。</p>
+    <p class="story-p rv">為什麼會這樣？因為「很有感覺」這四個字，Claude 看不到形狀，它不知道你要的是慢慢浮現，還是用力砸下來。所以我把 350 個動態效果放在同一個頁面，每一個都會動，你一眼就看得到它長什麼樣子，再把那一段描述複製給 Claude，它就知道你要什麼。</p>
+    <p class="story-p rv">你不需要先懂動畫，也不用記住任何專有名詞，只需要先找到一個你會說「就是這個」的效果。</p>
   </div>
+  <div class="edge" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><defs><linearGradient id="eb2" x1="0" x2="1"><stop offset="0" stop-color="#ff99c8"/><stop offset=".35" stop-color="#e4c1f9"/><stop offset=".7" stop-color="#a9def9"/><stop offset="1" stop-color="#d0f4de"/></linearGradient><linearGradient id="em2" x1="0" x2="1"><stop offset="0" stop-color="#a9def9"/><stop offset=".4" stop-color="#d0f4de"/><stop offset=".75" stop-color="#fcf6bd"/><stop offset="1" stop-color="#ff99c8"/></linearGradient><linearGradient id="el2" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient></defs><g transform="translate(1440 0) scale(-1 1)"><path d="M0 70C220 150 470 10 760 70S1190 150 1440 55V160H0Z" fill="url(#eb2)" opacity=".62"/><path d="M0 102C260 32 540 162 840 96S1250 52 1440 106V160H0Z" fill="url(#em2)" opacity=".8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134V160H0Z" fill="#F7F0FF"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134" fill="none" stroke="url(#el2)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></g></svg></div>
 </section>
 
-<section class="sec how" id="how">
-  <div class="wrap">
-    <h2>三個步驟，從看到變成用到</h2>
-    <div class="steps">
-      <article class="step"><b>1</b><h3>先逛一逛</h3><p>往下滑，每一張卡片都是一個會動的效果。看到喜歡的，就按「加入清單」，選 3 到 5 個就夠了，因為效果放得越多，觀眾越容易只記得動畫，忘了你想說的話。</p></article>
-      <article class="step"><b>2</b><h3>複製提示詞</h3><p>每一張卡片都有「複製提示詞」。如果你想一次拿好幾個，就按上面的「我的清單」，再按「複製全部清單」，它們會排成一份，直接可以貼。</p></article>
-      <article class="step"><b>3</b><h3>貼給 Claude</h3><p>把提示詞貼給 Claude，再跟它說這個效果要用在網頁還是影片。它會照著描述做出第一版，你再告訴它哪裡要調整，直到你覺得可以。</p></article>
+<!-- HOW -->
+<section class="sec skills cut ov" id="how" style="z-index:9">
+  <div class="bgm"></div>
+  <div class="wrap med">
+    <div class="head rv">
+      <span class="tag">怎麼用</span>
+      <h2 class="h2">三個步驟，從看到變成用到</h2>
     </div>
-    <div class="codebox" id="example">
-      <div class="codebar"><span>貼給 Claude 的樣子</span><a href="#" data-copy-example>複製提示詞</a></div>
+    <ol class="ol">
+      <li class="rv"><b>先逛一逛</b><span>往下滑，每一張卡片都是一個會動的效果。看到喜歡的，就按「加入清單」，選 3 到 5 個就夠了，因為效果放得越多，觀眾越容易只記得動畫，忘了你想說的話。</span></li>
+      <li class="rv"><b>複製提示詞</b><span>每一張卡片都有「複製提示詞」。如果你想一次拿好幾個，就按上面的「我的清單」，再按「複製全部清單」，它們會排成一份，直接可以貼。</span></li>
+      <li class="rv"><b>貼給 Claude</b><span>把提示詞貼給 Claude，再跟它說這個效果要用在網頁還是影片。它會照著描述做出第一版，你再告訴它哪裡要調整，直到你覺得可以。</span></li>
+    </ol>
+    <div class="codebox rv" id="example">
+      <div class="codebar"><span>貼給 Claude 的樣子</span><a href="#" role="button" data-copy-example>複製提示詞</a></div>
       <pre id="examplePre">請幫我在這個頁面加上下面的動態效果：
 
 1.「逐字模糊浮現」：每個字從模糊慢慢變清楚，適合安靜、有感覺的開場。
@@ -78,66 +77,71 @@
 長度大約 1.8 到 3 秒，節奏乾淨，不要搶走主角。</pre>
     </div>
   </div>
+  <div class="edge" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><defs><linearGradient id="eb3" x1="0" x2="1"><stop offset="0" stop-color="#ff99c8"/><stop offset=".35" stop-color="#e4c1f9"/><stop offset=".7" stop-color="#a9def9"/><stop offset="1" stop-color="#d0f4de"/></linearGradient><linearGradient id="em3" x1="0" x2="1"><stop offset="0" stop-color="#a9def9"/><stop offset=".4" stop-color="#d0f4de"/><stop offset=".75" stop-color="#fcf6bd"/><stop offset="1" stop-color="#ff99c8"/></linearGradient><linearGradient id="el3" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient></defs><g><path d="M0 70C220 150 470 10 760 70S1190 150 1440 55V160H0Z" fill="url(#eb3)" opacity=".62"/><path d="M0 102C260 32 540 162 840 96S1250 52 1440 106V160H0Z" fill="url(#em3)" opacity=".8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134V160H0Z" fill="#FFFBF8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134" fill="none" stroke="url(#el3)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></g></svg></div>
 </section>
 
-<section class="sec wall" id="wall">
+<!-- WALL -->
+<section class="sec guides wall cutf ov" id="wall" style="z-index:8">
+  <div class="bgm"></div>
   <div class="wrap">
-    <h2><span id="totalCount">350</span> 個動態效果</h2>
-    <p class="sub">點卡片可以放大看，互動型的效果還可以直接玩玩看。</p>
-  </div>
-  <div class="toolbar" id="toolbar">
-    <div class="wrap tb">
-      <div class="chips" id="chips" role="group" aria-label="效果分類"></div>
-      <label class="search"><span class="sr">搜尋效果</span><input id="q" type="search" placeholder="搜尋，例如：彈跳、霓虹"></label>
-      <button class="btn alt sm" id="favBtn" type="button">我的清單 <b id="favCount">0</b></button>
+    <div class="head rv">
+      <span class="tag">效果展示牆</span>
+      <h2 class="h2"><span id="totalCount">350</span> 個動態效果</h2>
+      <p class="lead">點卡片可以放大看，互動型的效果還可以直接玩玩看。</p>
     </div>
-  </div>
-  <div class="wrap">
+    <div class="toolbar glass" id="toolbar">
+      <div class="tb">
+        <div class="cats" id="chips" role="group" aria-label="效果分類"></div>
+        <label class="search"><span class="sr">搜尋效果</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="搜尋，例如：彈跳、霓虹"></label>
+        <button class="btn ghost sm" id="favBtn" type="button">我的清單 <b id="favCount">0</b></button>
+      </div>
+    </div>
     <div id="list"></div>
     <p id="empty" class="empty" hidden>找不到這個效果，換一個字再找找看。</p>
   </div>
+  <div class="edge" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><defs><linearGradient id="eb4" x1="0" x2="1"><stop offset="0" stop-color="#ff99c8"/><stop offset=".35" stop-color="#e4c1f9"/><stop offset=".7" stop-color="#a9def9"/><stop offset="1" stop-color="#d0f4de"/></linearGradient><linearGradient id="em4" x1="0" x2="1"><stop offset="0" stop-color="#a9def9"/><stop offset=".4" stop-color="#d0f4de"/><stop offset=".75" stop-color="#fcf6bd"/><stop offset="1" stop-color="#ff99c8"/></linearGradient><linearGradient id="el4" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient></defs><g transform="translate(1440 0) scale(-1 1)"><path d="M0 70C220 150 470 10 760 70S1190 150 1440 55V160H0Z" fill="url(#eb4)" opacity=".62"/><path d="M0 102C260 32 540 162 840 96S1250 52 1440 106V160H0Z" fill="url(#em4)" opacity=".8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134V160H0Z" fill="#EFFCF4"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134" fill="none" stroke="url(#el4)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></g></svg></div>
 </section>
 
-<section class="sec faq">
-  <div class="wrap narrow">
-    <h2>常見問題</h2>
-    <details><summary>這些效果要付費嗎？</summary><p>不用，整個頁面免費，也不用留 Email。</p></details>
-    <details><summary>我不會寫程式，也可以用嗎？</summary><p>可以。你只需要把描述複製下來，貼給 Claude，再告訴它你要用在哪裡。程式讓 Claude 去寫，你負責選你喜歡的樣子。</p></details>
-    <details><summary>效果可以用在影片，還是只能用在網頁？</summary><p>兩種都可以。網頁上的效果，Claude 會用 CSS 或 JavaScript 做；影片上的效果，你可以請它用像 HyperFrames 這樣的工具做成動畫。</p></details>
-    <details><summary>為什麼卡片上的動畫看起來比較簡單？</summary><p>因為卡片只是預覽，目的是讓你看清楚「它長什麼樣子」，不是最後的成品。真正用的時候，顏色、字、速度都可以換成你自己的。</p></details>
-    <details><summary>這些效果是你原創的嗎？</summary><p>不是全部。動態效果的原型整理自「煩躁胖子｜貼圖工作站」的動態展示牆（MIT 開源授權），我重新分類、用繁體中文重寫說明，也換成 Social Academy 的色彩。原專案的連結放在頁尾。</p></details>
+<!-- FAQ -->
+<section class="sec coach cut ov" id="faq" style="z-index:7">
+  <div class="bgm"></div>
+  <div class="wrap med">
+    <div class="head mid rv">
+      <span class="tag">常見問題</span>
+      <h2 class="h2">你可能想問</h2>
+    </div>
+    <div class="faq">
+      <details class="rv"><summary>這些效果要付費嗎？</summary><div class="ans"><p>不用，整個頁面免費，也不用留 Email。</p></div></details>
+      <details class="rv"><summary>我不會寫程式，也可以用嗎？</summary><div class="ans"><p>可以。你只需要把描述複製下來，貼給 Claude，再告訴它你要用在哪裡。程式讓 Claude 去寫，你負責選你喜歡的樣子。</p></div></details>
+      <details class="rv"><summary>效果可以用在影片，還是只能用在網頁？</summary><div class="ans"><p>兩種都可以。網頁上的效果，Claude 會用 CSS 或 JavaScript 做；影片上的效果，你可以請它用像 HyperFrames 這樣的工具做成動畫。</p></div></details>
+      <details class="rv"><summary>為什麼卡片上的動畫看起來比較簡單？</summary><div class="ans"><p>因為卡片只是預覽，目的是讓你看清楚「它長什麼樣子」，不是最後的成品。真正用的時候，顏色、字、速度都可以換成你自己的。</p></div></details>
+      <details class="rv"><summary>這些效果是你原創的嗎？</summary><div class="ans"><p>不是全部。動態效果的原型整理自「煩躁胖子｜貼圖工作站」的動態展示牆（MIT 開源授權），我重新分類、用繁體中文重寫說明，也換成 Social Academy 的色彩。原專案的授權檔案，跟這個頁面放在同一個資料庫裡。</p></div></details>
+    </div>
+    <p class="bk rv" style="text-align:center"><a href="https://www.socialacademy.cc/free-resources">← 回到全部免費資源</a></p>
   </div>
+  <div class="edge" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><defs><linearGradient id="eb5" x1="0" x2="1"><stop offset="0" stop-color="#ff99c8"/><stop offset=".35" stop-color="#e4c1f9"/><stop offset=".7" stop-color="#a9def9"/><stop offset="1" stop-color="#d0f4de"/></linearGradient><linearGradient id="em5" x1="0" x2="1"><stop offset="0" stop-color="#a9def9"/><stop offset=".4" stop-color="#d0f4de"/><stop offset=".75" stop-color="#fcf6bd"/><stop offset="1" stop-color="#ff99c8"/></linearGradient><linearGradient id="el5" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient></defs><g><path d="M0 70C220 150 470 10 760 70S1190 150 1440 55V160H0Z" fill="url(#eb5)" opacity=".62"/><path d="M0 102C260 32 540 162 840 96S1250 52 1440 106V160H0Z" fill="url(#em5)" opacity=".8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134V160H0Z" fill="#FFF6FA"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134" fill="none" stroke="url(#el5)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></g></svg></div>
 </section>
 
-<section class="sec cta">
-  <div class="wrap narrow center">
-    <h2>想看更多實用的 AI 方法嗎？</h2>
-    <p>訂閱電子報，收到更多實用的 AI 方法。</p>
-    <a class="btn pri light" href="https://www.socialacademy.cc/home#subscribe">訂閱電子報</a>
-    <p class="fine">免費，隨時可以取消。</p>
-    <p class="back"><a href="https://www.socialacademy.cc/free-resources">← 回到全部免費資源</a></p>
+<!-- NEWSLETTER -->
+<section class="sec sub cutf ov" id="newsletter" style="z-index:6">
+  <div class="wrap">
+    <div class="subbox glass rv">
+      <div class="orb gold" style="width:130px;aspect-ratio:1;right:-30px;top:-30px" aria-hidden="true"></div>
+      <div>
+        <span class="tag">每週電子報</span>
+        <h2>每個星期，一個免費的 AI 工具</h2>
+        <p>我每個星期寄一個我自己在用的 AI 工具、提示詞或系統給你。免費，不喜歡的話隨時可以取消。</p>
+      </div>
+      <div class="side">
+        <a class="btn pri block" href="https://www.socialacademy.cc/home#subscribe">訂閱每週電子報 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <small>免費，隨時可以取消。</small>
+      </div>
+    </div>
   </div>
+  <div class="edge" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><defs><linearGradient id="eb6" x1="0" x2="1"><stop offset="0" stop-color="#ff99c8"/><stop offset=".35" stop-color="#e4c1f9"/><stop offset=".7" stop-color="#a9def9"/><stop offset="1" stop-color="#d0f4de"/></linearGradient><linearGradient id="em6" x1="0" x2="1"><stop offset="0" stop-color="#a9def9"/><stop offset=".4" stop-color="#d0f4de"/><stop offset=".75" stop-color="#fcf6bd"/><stop offset="1" stop-color="#ff99c8"/></linearGradient><linearGradient id="el6" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient></defs><g transform="translate(1440 0) scale(-1 1)"><path d="M0 70C220 150 470 10 760 70S1190 150 1440 55V160H0Z" fill="url(#eb6)" opacity=".62"/><path d="M0 102C260 32 540 162 840 96S1250 52 1440 106V160H0Z" fill="url(#em6)" opacity=".8"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134V160H0Z" fill="#2B1B3D"/><path d="M0 130C240 84 520 168 820 126S1260 94 1440 134" fill="none" stroke="url(#el6)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></g></svg></div>
 </section>
+<div class="endcap" aria-hidden="true"></div>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <div>
-      <a class="logo inv" href="https://www.socialacademy.cc/home"><img src="assets/logo.png" alt="" width="40" height="40"><span>Social Academy.cc</span></a>
-    </div>
-    <div>
-      <h4>前往</h4>
-      <a href="https://www.socialacademy.cc/home">首頁</a>
-      <a href="https://www.socialacademy.cc/free-resources">免費資源</a>
-      <a href="https://www.socialacademy.cc/home#subscribe">訂閱電子報</a>
-    </div>
-    <div>
-      <h4>來源與授權</h4>
-      <p>動態效果原型整理自 <a href="https://github.com/a8631071-blip/fanzo-sticker" target="_blank" rel="noopener">煩躁胖子｜貼圖工作站</a>（MIT）。<a href="LICENSE-REFERENCE.txt">授權全文</a></p>
-    </div>
-  </div>
-  <p class="copy wrap">© 2026 Social Academy</p>
-</footer>
 
 <dialog id="viewer" aria-label="效果預覽">
   <div class="vhead"><strong id="vTitle"></strong><button type="button" class="x" id="vClose" aria-label="關閉">×</button></div>
@@ -145,10 +149,10 @@
   <p id="vDesc" class="vdesc"></p>
   <p class="vhint" id="vHint"></p>
   <div class="vacts">
-    <button type="button" class="btn alt sm" id="vPrev">← 上一個</button>
+    <button type="button" class="btn ghost sm" id="vPrev">← 上一個</button>
     <button type="button" class="btn pri sm" id="vCopy">複製提示詞</button>
-    <button type="button" class="btn alt sm" id="vFav">加入清單</button>
-    <button type="button" class="btn alt sm" id="vNext">下一個 →</button>
+    <button type="button" class="btn ghost sm" id="vFav">加入清單</button>
+    <button type="button" class="btn ghost sm" id="vNext">下一個 →</button>
   </div>
 </dialog>
 
@@ -158,7 +162,7 @@
   <p id="favEmpty" class="empty">清單還是空的，去逛一逛，看到喜歡的就按「加入清單」。</p>
   <div class="vacts">
     <button type="button" class="btn pri sm" id="favCopy">複製全部清單</button>
-    <button type="button" class="btn alt sm" id="favClear">清空</button>
+    <button type="button" class="btn ghost sm" id="favClear">清空</button>
   </div>
 </dialog>
 
@@ -169,5 +173,21 @@
 <script src="assets/interactive.js"></script>
 <script src="assets/wall-demo.js"></script>
 <script src="assets/site.js"></script>
+<script>
+(function(){
+  document.documentElement.classList.add('js-ok');
+  var items=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){
+        var sib=[].slice.call(e.target.parentNode.children).filter(function(x){return x.classList.contains('rv')});
+        e.target.style.transitionDelay=(Math.max(0,sib.indexOf(e.target))%3*110)+'ms';
+        e.target.classList.add('in');io.unobserve(e.target);
+      }
+    })},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(el){io.observe(el)});
+  }else{items.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
 </body>
 </html>
